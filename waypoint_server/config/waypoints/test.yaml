@@ -9,52 +9,10 @@ waypoint_server:
     y: 0
     z: 1.57000005
   waypoints:
-    - id: 3
+    - id: registed_0_1795933776715913389
       position:
-        x: -7.07602692
-        y: -51.7538528
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: -0
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 5.000000
-      connections:
-        - 1
-    - id: registed_0_1792207744380591481
-      position:
-        x: -12.2998238
-        y: -69.6240387
-        z: -2.99999905
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_0_1792207836380317441
-      position:
-        x: -46.1823502
-        y: -108.769699
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792208032380224250
-      position:
-        x: -77.0552521
-        y: 40.0493469
+        x: -112.515411
+        y: 227.243896
         z: -3
       euler_angles:
         x: 0
@@ -62,11 +20,27 @@ waypoint_server:
         z: -1.57000005
       properties:
         - key: goal_radius
-          value: 2.000000
+          value: 1
+        - key: stop
+          value: false
+    - id: registed_0_1795933724790528677
+      position:
+        x: -108.047897
+        y: 226.944687
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2
+        - key: stop
+          value: false
     - id: registed_0_1792207820380168339
       position:
-        x: -13.7365036
-        y: -99.8512421
+        x: -13.1254883
+        y: -99.8352509
         z: -2.99999905
       euler_angles:
         x: 0
@@ -74,75 +48,21 @@ waypoint_server:
         z: -1.57000005
       properties:
         - key: stop
-          value: ""
-    - id: registed_0_1792207760380132349
+          value: false
+    - id: registed_0_1792207792380160105
       position:
-        x: -14.3448448
-        y: -72.5421753
-        z: -2.99999905
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_0_1792207870380232612
-      position:
-        x: -81.086525
-        y: -114.305779
+        x: -16.7375641
+        y: -84.5722961
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
       properties:
-        - key: stop
-          value: ""
         - key: goal_radius
           value: 2.000000
-    - id: registed_0_1792207736380120120
-      position:
-        x: -13.957756
-        y: -58.3719368
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
         - key: stop
           value: ""
-        - key: goal_radius
-          value: 3.000000
-    - id: registed_0_1792207948380195208
-      position:
-        x: -99.1679688
-        y: -28.9706421
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 3.000000
-    - id: registed_0_1763289694810931109
-      position:
-        x: 4.31729507
-        y: -50.6552734
-        z: -3.00003052
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 4.000000
     - id: registed_0_1792207778380342550
       position:
         x: -13.9937706
@@ -153,24 +73,10 @@ waypoint_server:
         y: 0
         z: -1.57000005
       properties:
-        - key: stop
-          value: ""
         - key: goal_radius
           value: 2.000000
-    - id: registed_0_1792207792380160105
-      position:
-        x: -16.7376251
-        y: -84.5723953
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
         - key: stop
           value: ""
-        - key: goal_radius
-          value: 2.000000
     - id: registed_0_1792207984380627647
       position:
         x: -72.6695328
@@ -183,110 +89,6 @@ waypoint_server:
       properties:
         - key: stop
           value: true
-    - id: registed_0_1792207810380323140
-      position:
-        x: -14.4101639
-        y: -96.7011185
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_1_1794023129817401253
-      position:
-        x: -102.420975
-        y: 220.961151
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: goal_radius
-          value: 3.000000
-    - id: registed_1_1794024485201602025
-      position:
-        x: -85.9648132
-        y: -91.1855011
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 1.0
-    - id: 2
-      position:
-        x: 0.325938225
-        y: -15.2307739
-        z: -3
-      euler_angles:
-        x: -0
-        y: -0
-        z: 1.58006132
-      properties:
-        - key: stop
-          value: false
-        - key: goal_radius
-          value: 3.000000
-    - id: registed_0_1792208050380331545
-      position:
-        x: -86.6807632
-        y: 120.544258
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: goal_radius
-          value: 3.000000
-    - id: registed_0_1792207996380427422
-      position:
-        x: -78.7506104
-        y: 9.98361206
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792207958380126970
-      position:
-        x: -99.9369659
-        y: -10.9528198
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792207914380124702
-      position:
-        x: -89.408783
-        y: -64.3750534
-        z: -2.99999619
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
     - id: registed_0_1792208010380138598
       position:
         x: -80.8104095
@@ -301,8 +103,22 @@ waypoint_server:
           value: true
     - id: registed_0_1792207904380271900
       position:
-        x: -88.0115128
-        y: -96.1826859
+        x: -86.651741
+        y: -96.6672516
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1792207870380232612
+      position:
+        x: -80.9156189
+        y: -115.158875
         z: -3
       euler_angles:
         x: 0
@@ -311,10 +127,12 @@ waypoint_server:
       properties:
         - key: goal_radius
           value: 2.000000
-    - id: registed_0_1792208042380163192
+        - key: stop
+          value: false
+    - id: registed_0_1792207948380195208
       position:
-        x: -76.419693
-        y: 48.3513107
+        x: -97.2938919
+        y: -27.2625275
         z: -3
       euler_angles:
         x: 0
@@ -323,6 +141,48 @@ waypoint_server:
       properties:
         - key: goal_radius
           value: 3.000000
+        - key: stop
+          value: false
+    - id: registed_0_1792207736380120120
+      position:
+        x: -13.957756
+        y: -58.3718948
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 3.000000
+        - key: stop
+          value: ""
+    - id: registed_0_1792207958380126970
+      position:
+        x: -99.9368668
+        y: -10.9528198
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+        - key: stop
+          value: ""
+    - id: registed_0_1792207914380124702
+      position:
+        x: -89.408783
+        y: -64.3750534
+        z: -2.99999619
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
     - id: registed_0_1792207934380246495
       position:
         x: -94.6186447
@@ -345,24 +205,24 @@ waypoint_server:
         y: 0
         z: -1.57000005
       properties:
-        - key: stop
-          value: ""
         - key: goal_radius
           value: 2.000000
+        - key: stop
+          value: ""
     - id: registed_0_1792207882380390023
       position:
-        x: -85.4355164
-        y: -111.220444
+        x: -85.4266663
+        y: -112.142288
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
       properties:
-        - key: stop
-          value: ""
         - key: goal_radius
           value: 2.000000
+        - key: stop
+          value: false
     - id: registed_0_1792207968383367034
       position:
         x: -70.673912
@@ -377,22 +237,22 @@ waypoint_server:
           value: ""
     - id: registed_0_1792212880596771450
       position:
-        x: -15.4006577
-        y: -104.089325
+        x: -15.8921356
+        y: -105.406395
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
       properties:
-        - key: stop
-          value: ""
         - key: goal_radius
           value: 2.000000
+        - key: stop
+          value: false
     - id: registed_0_1792212816596706933
       position:
-        x: -16.2276917
-        y: -93.5833588
+        x: -15.5476379
+        y: -93.5138779
         z: -3
       euler_angles:
         x: 0
@@ -400,10 +260,10 @@ waypoint_server:
         z: -1.57000005
       properties:
         - key: stop
-          value: ""
+          value: false
     - id: 1
       position:
-        x: -5.35565186
+        x: -5.35563469
         y: 16.3145237
         z: -3
       euler_angles:
@@ -411,9 +271,197 @@ waypoint_server:
         y: 0
         z: -0
       properties:
-        - key: goal_radius
-          value: 4.000000
         - key: stop
           value: false
+        - key: goal_radius
+          value: 4.000000
       connections:
         - 2
+    - id: registed_0_1792208042380163192
+      position:
+        x: -76.419693
+        y: 48.3513107
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 3.000000
+    - id: registed_0_1763289694810931109
+      position:
+        x: 4.25733566
+        y: -48.951622
+        z: -3.00003052
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 6
+        - key: stop
+          value: false
+    - id: registed_0_1792207760380132349
+      position:
+        x: -14.3448448
+        y: -72.5421753
+        z: -2.99999905
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+    - id: registed_0_1792208032380224250
+      position:
+        x: -77.0552521
+        y: 40.0493469
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1792207836380317441
+      position:
+        x: -46.1548462
+        y: -109.681549
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+        - key: stop
+          value: false
+    - id: registed_0_1792207744380591481
+      position:
+        x: -12.2998238
+        y: -69.6240387
+        z: -2.99999905
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+    - id: 3
+      position:
+        x: -7.07602692
+        y: -51.7538528
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: -0
+      properties:
+        - key: goal_radius
+          value: 5.000000
+        - key: stop
+          value: ""
+      connections:
+        - 1
+    - id: registed_0_1795933776920695604
+      position:
+        x: -207.902084
+        y: 212.462341
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 1
+        - key: stop
+          value: false
+    - id: registed_0_1792207810380323140
+      position:
+        x: -14.4100952
+        y: -96.7009735
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.14957762
+      properties:
+        - key: stop
+          value: false
+    - id: registed_1_1794023129817401253
+      position:
+        x: -102.420975
+        y: 220.961151
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -3.01729298
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 3.000000
+    - id: registed_1_1794024485201602025
+      position:
+        x: -85.1006317
+        y: -91.5524673
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 1.0
+        - key: stop
+          value: false
+    - id: 2
+      position:
+        x: 0.157587051
+        y: -15.212821
+        z: -3
+      euler_angles:
+        x: -0
+        y: -0
+        z: 1.58006132
+      properties:
+        - key: goal_radius
+          value: 5
+        - key: stop
+          value: false
+    - id: registed_0_1792208050380331545
+      position:
+        x: -83.0287247
+        y: 96.1556091
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 3.000000
+    - id: registed_0_1792207996380427422
+      position:
+        x: -78.7504959
+        y: 9.98355103
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+        - key: stop
+          value: ""

@@ -32,4 +32,7 @@ waypoint_server:
       - registed_0_1792208042380163192
       - registed_0_1792208050380331545
       - registed_1_1794023129817401253
-    count_of_skip_ids: 1 
+      - registed_0_1795933724790528677
+      - registed_0_1795933776715913389
+      - registed_0_1795933776920695604
+    count_of_skip_ids: 1
