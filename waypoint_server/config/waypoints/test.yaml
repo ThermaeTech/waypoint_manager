@@ -9,58 +9,232 @@ waypoint_server:
     y: 0
     z: 1.57000005
   waypoints:
-    - id: registed_1_1796392904784950121
+    - id: registed_0_1796475334583229647
       position:
-        x: -4.17740154
-        y: 9.89298439
+        x: -160.779739
+        y: 221.366867
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
-    - id: registed_1_1796392885973711395
+    - id: registed_0_1796473650898489848
       position:
-        x: -30.0944099
-        y: 1.20069504
+        x: -7.3987484
+        y: 28.0582771
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-    - id: registed_1_1796392853909934906
+        z: -0.87777549
+    - id: registed_0_1796473614030153062
       position:
-        x: -73.2060547
-        y: -0.337394714
+        x: -19.329586
+        y: 4.14953613
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-    - id: registed_1_1796392812806364440
+        z: -0.87777549
+    - id: registed_0_1796473564341869024
       position:
-        x: -81.2433395
-        y: 27.4095955
+        x: -55.9869194
+        y: -4.10413742
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-    - id: registed_1_1796392803755245523
+        z: -0.87777549
+    - id: registed_0_1796473527180164567
       position:
-        x: -78.7551422
-        y: 40.0136185
+        x: -78.7710571
+        y: 9.97548676
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
+        z: -0.87777549
       properties:
         - key: stop
           value: true
-    - id: registed_1_1796392749212054864
+    - id: registed_0_1796473510998502919
       position:
-        x: -249.632202
-        y: 206.69043
+        x: -81.9114075
+        y: 27.0872612
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473480629900978
+      position:
+        x: -77.0182419
+        y: 40.0394135
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.94554937
+      properties:
+        - key: stop
+          value: true
+    - id: registed_0_1796473442274387125
+      position:
+        x: -76.6604309
+        y: 48.0757942
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473366631464283
+      position:
+        x: -83.8171082
+        y: 95.6917343
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473340063631947
+      position:
+        x: -102.63356
+        y: 220.747131
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473323374131047
+      position:
+        x: -112.250351
+        y: 228.688553
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473312705835167
+      position:
+        x: -136.664703
+        y: 224.934921
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473583133678676
+      position:
+        x: -43.5238571
+        y: -2.50550842
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473279932686763
+      position:
+        x: -160.840332
+        y: 221.345215
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473237527322503
+      position:
+        x: -238.247467
+        y: 209.263535
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796476866994656821
+      position:
+        x: -166.949875
+        y: 218.783707
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.227807939
+    - id: registed_0_1796473229219369556
+      position:
+        x: -250.273773
+        y: 206.468796
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.51397824
+    - id: registed_0_1796473086125587784
+      position:
+        x: -286.382446
+        y: 408.128418
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796473073097331586
+      position:
+        x: -275.694946
+        y: 415.285095
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796473066833836657
+      position:
+        x: -271.58728
+        y: 417.080353
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796473039458861580
+      position:
+        x: -263.568481
+        y: 418.482483
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796473001767491538
+      position:
+        x: -241.470581
+        y: 417.9953
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796472822106763102
+      position:
+        x: -210.917358
+        y: 426.535767
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796472782376411306
+      position:
+        x: -157.286316
+        y: 434.797516
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792208032380224250
+      position:
+        x: -77.0552521
+        y: 40.0493469
         z: -3
       euler_angles:
         x: 0
@@ -69,160 +243,131 @@ waypoint_server:
       properties:
         - key: stop
           value: false
-    - id: registed_1_1796392608281324824
+        - key: goal_radius
+          value: 2.000000
+    - id: 2
       position:
-        x: -153.455994
-        y: 433.372223
+        x: 0.157587051
+        y: -15.212821
         z: -3
       euler_angles:
         x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392597928995857
-      position:
-        x: -148.400604
-        y: 428.052216
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392592326627892
-      position:
-        x: -143.956085
-        y: 403.502441
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392723140021404
-      position:
-        x: -253.833832
-        y: 225.418091
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: true
-    - id: registed_1_1796392588943990764
-      position:
-        x: -141.61673
-        y: 393.24826
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392582883139050
-      position:
-        x: -139.048004
-        y: 392.5914
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392533539845218
-      position:
-        x: -52.7122192
-        y: 389.925751
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392527268800562
-      position:
-        x: -48.6014709
-        y: 386.683228
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392882456409064
-      position:
-        x: -45.8837128
-        y: -2.14030075
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392523864068526
-      position:
-        x: -36.2784424
-        y: 388.52832
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392520638882824
-      position:
-        x: -33.4253845
-        y: 390.644287
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392893631989318
-      position:
-        x: -20.4268551
-        y: 4.32175255
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392507468860756
-      position:
-        x: -36.5861816
-        y: 425.216156
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392112408549334
-      position:
-        x: -46.9276123
-        y: 451.543152
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392576224053689
-      position:
-        x: -112.342926
-        y: 396.969788
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_0_1792207810380323140
-      position:
-        x: -14.4100952
-        y: -96.7009735
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.14957762
+        y: -0
+        z: 1.58006132
       properties:
         - key: stop
           value: false
-    - id: registed_0_1795933776920695604
+        - key: goal_radius
+          value: 5
+    - id: registed_1_1794023129817401253
       position:
-        x: -145.796387
-        y: 223.422394
+        x: -102.420975
+        y: 220.961151
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -3.01729298
+      properties:
+        - key: goal_radius
+          value: 3.000000
+        - key: stop
+          value: false
+    - id: registed_0_1796473554506680257
+      position:
+        x: -70.3143616
+        y: -6.34149933
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1792207914380124702
+      position:
+        x: -89.408783
+        y: -64.3750534
+        z: -2.99999619
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+    - id: registed_0_1792207958380126970
+      position:
+        x: -99.936615
+        y: -10.9528503
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1796473102337382976
+      position:
+        x: -284.621735
+        y: 373.360291
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792207904380271900
+      position:
+        x: -86.651741
+        y: -96.6672516
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+        - key: stop
+          value: false
+    - id: registed_0_1792208010380138598
+      position:
+        x: -80.8104095
+        y: 27.4232635
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 1.46858335
+      properties:
+        - key: stop
+          value: true
+    - id: registed_0_1796473028574299779
+      position:
+        x: -244.865051
+        y: 417.210999
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792207820380168339
+      position:
+        x: -13.1254959
+        y: -99.8352203
+        z: -2.99999905
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+    - id: registed_0_1795933776715913389
+      position:
+        x: -115.01265
+        y: 228.093658
         z: -3
       euler_angles:
         x: 0
@@ -233,6 +378,376 @@ waypoint_server:
           value: false
         - key: goal_radius
           value: 1
+    - id: registed_0_1792207984380627647
+      position:
+        x: -73.2329636
+        y: -0.100761414
+        z: -3
+      euler_angles:
+        x: -0
+        y: -0
+        z: 2.22216415
+      properties:
+        - key: stop
+          value: true
+    - id: registed_0_1796473336013143584
+      position:
+        x: -108.046219
+        y: 227.560211
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_1_1796391994578517523
+      position:
+        x: -280.559021
+        y: 414.149323
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1795933724790528677
+      position:
+        x: -107.865707
+        y: 227.538116
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 2
+    - id: registed_0_1796472954435043979
+      position:
+        x: -222.359772
+        y: 421.424744
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792208042380163192
+      position:
+        x: -76.419693
+        y: 48.3512955
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 3.000000
+    - id: registed_1_1796392017084992147
+      position:
+        x: -256.951172
+        y: 419.272583
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1792207870380232612
+      position:
+        x: -80.915596
+        y: -115.158859
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1796473643688806711
+      position:
+        x: -4.13581181
+        y: 9.33729553
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_1_1796392076834774737
+      position:
+        x: -161.322937
+        y: 434.015564
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_0_1792207778380342550
+      position:
+        x: -13.9937706
+        y: -77.5532455
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1796473265503939812
+      position:
+        x: -184.713699
+        y: 217.889847
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_1_1796391799705310968
+      position:
+        x: -238.850739
+        y: 209.019867
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796391907725748854
+      position:
+        x: -249.937668
+        y: 206.698776
+        z: -3
+      euler_angles:
+        x: 8.74227624e-08
+        y: 1.50995874e-07
+        z: 1.76876378
+      properties:
+        - key: stop
+          value: true
+    - id: registed_1_1796391947341714744
+      position:
+        x: -268.501923
+        y: 269.142944
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1796475286224286780
+      position:
+        x: -167.135605
+        y: 218.803055
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -2.89084959
+      properties:
+        - key: stop
+          value: true
+    - id: registed_1_1796392523864068526
+      position:
+        x: -36.2784424
+        y: 388.52832
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_0_1763289694810931109
+      position:
+        x: 4.25727463
+        y: -48.9514008
+        z: -3.00003052
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 6
+    - id: registed_0_1796472787450821219
+      position:
+        x: -183.396301
+        y: 430.831696
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796391924541123742
+      position:
+        x: -262.521912
+        y: 236.023972
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_1_1796391967472544686
+      position:
+        x: -274.259125
+        y: 306.049316
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1796476794030124031
+      position:
+        x: -176.99411
+        y: 217.080597
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.227807939
+      properties:
+        - key: stop
+          value: true
+    - id: registed_0_1792207792380160105
+      position:
+        x: -16.7373886
+        y: -84.5719986
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_1_1796391755943421257
+      position:
+        x: -181.706375
+        y: 218.311737
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796392592326627892
+      position:
+        x: -143.956055
+        y: 403.502441
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796391983067517531
+      position:
+        x: -288.461884
+        y: 396.972076
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796392090049934382
+      position:
+        x: -82.5867615
+        y: 446.313354
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_1_1796392533539845218
+      position:
+        x: -52.7122192
+        y: 389.92572
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_1_1796392040704879148
+      position:
+        x: -225.601013
+        y: 421.016174
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_0_1796473252053352244
+      position:
+        x: -213.434692
+        y: 213.082077
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -0.87777549
+    - id: registed_0_1796473187467639555
+      position:
+        x: -254.475754
+        y: 225.089584
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.45023155
+      properties:
+        - key: stop
+          value: true
+    - id: registed_1_1796392548919003012
+      position:
+        x: -61.8152771
+        y: 405.10498
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796391916688231334
+      position:
+        x: -254.418243
+        y: 224.905228
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1796473092485843257
+      position:
+        x: -288.700226
+        y: 396.929626
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796392083802210636
+      position:
+        x: -124.045624
+        y: 439.896179
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_1_1796391973299489435
+      position:
+        x: -281.304596
+        y: 350.356506
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
     - id: 3
       position:
         x: -7.07602692
@@ -249,111 +764,114 @@ waypoint_server:
           value: 5.000000
       connections:
         - 1
-    - id: registed_0_1792207744380591481
+    - id: registed_1_1796392520638882824
       position:
-        x: -12.2998238
-        y: -69.6240387
-        z: -2.99999905
+        x: -33.4258118
+        y: 390.644287
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_0_1796473548902070945
+      position:
+        x: -72.7563782
+        y: -0.261299133
+        z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_0_1792207836380317441
+        z: -0.87777549
+    - id: registed_0_1796473114233805888
       position:
-        x: -46.1548386
-        y: -109.681511
+        x: -277.500519
+        y: 325.8172
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796392588943990764
+      position:
+        x: -141.616272
+        y: 393.24762
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796392559167552842
+      position:
+        x: -77.6576843
+        y: 402.512299
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796392058533481081
+      position:
+        x: -220.243652
+        y: 421.73584
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_1_1796392026094742842
+      position:
+        x: -247.236359
+        y: 420.760193
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
+    - id: registed_0_1796473182569846446
+      position:
+        x: -262.590271
+        y: 235.894699
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.50283289
       properties:
-        - key: stop
-          value: false
         - key: goal_radius
-          value: 2.000000
-    - id: registed_1_1796392036309992497
-      position:
-        x: -241.446655
-        y: 418.007324
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
+          value: 1.0
         - key: stop
           value: true
-    - id: registed_0_1792207760380132349
+    - id: registed_0_1796473078108496679
       position:
-        x: -14.3448448
-        y: -72.5421753
-        z: -2.99999905
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_0_1763289694810931109
-      position:
-        x: 4.25731277
-        y: -48.9515305
-        z: -3.00003052
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: false
-        - key: goal_radius
-          value: 6
-    - id: 1
-      position:
-        x: -5.35561562
-        y: 16.3145218
+        x: -280.743561
+        y: 414.083099
         z: -3
       euler_angles:
         x: -0
         y: 0
-        z: -0
-      properties:
-        - key: goal_radius
-          value: 4.000000
-        - key: stop
-          value: false
-      connections:
-        - 2
-    - id: registed_0_1792212816596706933
+        z: 0.0994291231
+    - id: registed_1_1796392527268800562
       position:
-        x: -15.5475616
-        y: -93.5138779
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: false
-    - id: registed_1_1796392119341463219
-      position:
-        x: -40.8520508
-        y: 448.416443
+        x: -48.6013794
+        y: 386.683228
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.261268079
-    - id: registed_0_1792207968383367034
+    - id: registed_0_1796472879526822515
       position:
-        x: -70.673912
-        y: -6.56838989
+        x: -218.911407
+        y: 425.223602
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792207996380427422
+      position:
+        x: -78.7501831
+        y: 9.98337555
         z: -3
       euler_angles:
         x: 0
@@ -362,33 +880,60 @@ waypoint_server:
       properties:
         - key: stop
           value: ""
-    - id: registed_1_1796392515230955728
-      position:
-        x: -31.3400879
-        y: 395.26535
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_0_1792212880596771450
-      position:
-        x: -15.891983
-        y: -105.406395
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: false
         - key: goal_radius
           value: 2.000000
+    - id: registed_1_1796391990025145231
+      position:
+        x: -286.146606
+        y: 408.17395
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796391999941979676
+      position:
+        x: -275.548615
+        y: 415.331543
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_0_1796473146963834201
+      position:
+        x: -269.670959
+        y: 277.596649
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1796392068943968165
+      position:
+        x: -198.871368
+        y: 428.371399
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_0_1792207934380246495
+      position:
+        x: -94.6186447
+        y: -28.2013474
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: ""
     - id: registed_0_1792207882380390023
       position:
-        x: -85.4265671
-        y: -112.142159
+        x: -85.4264526
+        y: -112.141907
         z: -3
       euler_angles:
         x: 0
@@ -413,32 +958,11 @@ waypoint_server:
           value: ""
         - key: goal_radius
           value: 2.000000
-    - id: registed_1_1796391799705310968
+    - id: registed_0_1792208050380331545
       position:
-        x: -238.850952
-        y: 209.02002
+        x: -82.7765503
+        y: 96.0161514
         z: -3.00003052
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392840770042582
-      position:
-        x: -79.1996002
-        y: 9.91864014
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: true
-    - id: registed_0_1792208042380163192
-      position:
-        x: -76.419693
-        y: 48.3513107
-        z: -3
       euler_angles:
         x: 0
         y: 0
@@ -446,10 +970,30 @@ waypoint_server:
       properties:
         - key: goal_radius
           value: 3.000000
-    - id: registed_0_1795933724790528677
+        - key: stop
+          value: false
+    - id: registed_1_1796392539285563039
       position:
-        x: -107.865707
-        y: 227.538116
+        x: -56.4424744
+        y: 405.595673
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.261268079
+    - id: registed_1_1796392582883139050
+      position:
+        x: -139.047974
+        y: 392.59137
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_1_1794024485201602025
+      position:
+        x: -85.1006317
+        y: -91.5524673
         z: -3
       euler_angles:
         x: 0
@@ -459,30 +1003,66 @@ waypoint_server:
         - key: stop
           value: false
         - key: goal_radius
-          value: 2
-    - id: registed_1_1796391994578517523
+          value: 1.0
+    - id: registed_1_1796392063878768838
       position:
-        x: -280.559113
-        y: 414.149506
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392076834774737
-      position:
-        x: -161.322845
-        y: 434.015656
+        x: -217.550873
+        y: 425.390808
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.261268079
-    - id: registed_0_1792207778380342550
+    - id: registed_1_1796391782927526682
       position:
-        x: -13.9937706
-        y: -77.5532455
+        x: -218.576431
+        y: 212.38559
         z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796392005394764161
+      position:
+        x: -269.087311
+        y: 417.531708
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796392032461471782
+      position:
+        x: -245.098114
+        y: 417.488647
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.57000005
+    - id: registed_1_1796392569839475086
+      position:
+        x: -93.2228088
+        y: 400.236267
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1796473033840807498
+      position:
+        x: -247.842316
+        y: 420.416351
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792207760380132349
+      position:
+        x: -14.3448448
+        y: -72.5421753
+        z: -2.99999905
       euler_angles:
         x: 0
         y: 0
@@ -490,24 +1070,57 @@ waypoint_server:
       properties:
         - key: stop
           value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792207984380627647
+    - id: registed_0_1792207836380317441
       position:
-        x: -72.6695328
-        y: -0.257377625
+        x: -46.1548386
+        y: -109.681511
         z: -3
       euler_angles:
-        x: -0
-        y: -0
-        z: 2.22216415
+        x: 0
+        y: 0
+        z: -1.57000005
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_0_1796475543886211399
+      position:
+        x: -242.654892
+        y: 208.153717
+        z: -3
+      euler_angles:
+        x: 8.74227695e-08
+        y: 1.50995831e-07
+        z: -2.9340961
       properties:
         - key: stop
           value: true
-    - id: registed_0_1795933776715913389
+    - id: registed_1_1796392036309992497
       position:
-        x: -115.012665
-        y: 228.09375
+        x: -241.446564
+        y: 418.007141
+        z: -3
+      euler_angles:
+        x: 1.05913031e-07
+        y: 1.20649858e-07
+        z: 0.161483198
+      properties:
+        - key: stop
+          value: true
+    - id: registed_0_1796475409977766015
+      position:
+        x: -176.933487
+        y: 217.012131
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -2.89084959
+    - id: registed_0_1795933776920695604
+      position:
+        x: -145.796173
+        y: 223.422043
         z: -3
       euler_angles:
         x: 0
@@ -518,10 +1131,31 @@ waypoint_server:
           value: false
         - key: goal_radius
           value: 1
-    - id: registed_0_1792207820380168339
+    - id: registed_1_1796392576224053689
       position:
-        x: -13.1254959
-        y: -99.8352203
+        x: -112.342926
+        y: 396.969177
+        z: -3
+      euler_angles:
+        x: -0
+        y: 0
+        z: 0.0994291231
+    - id: registed_0_1792207810380323140
+      position:
+        x: -14.4100952
+        y: -96.7009735
+        z: -3
+      euler_angles:
+        x: 0
+        y: 0
+        z: -1.14957762
+      properties:
+        - key: stop
+          value: false
+    - id: registed_0_1792207744380591481
+      position:
+        x: -12.2998238
+        y: -69.6240387
         z: -2.99999905
       euler_angles:
         x: 0
@@ -529,45 +1163,25 @@ waypoint_server:
         z: -1.57000005
       properties:
         - key: stop
-          value: false
-    - id: registed_1_1796392652616245269
+          value: ""
+    - id: registed_1_1796392507468860756
       position:
-        x: -225.522003
-        y: 420.496002
+        x: -37.0412903
+        y: 425.940002
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.261268079
-      properties:
-        - key: stop
-          value: true
-    - id: registed_0_1792208010380138598
+    - id: registed_1_1796392112408549334
       position:
-        x: -80.8104095
-        y: 27.4232635
+        x: -46.9273987
+        y: 451.54248
         z: -3
       euler_angles:
         x: -0
         y: 0
-        z: 1.46858335
-      properties:
-        - key: stop
-          value: true
-    - id: registed_0_1792207904380271900
-      position:
-        x: -86.651741
-        y: -96.6672516
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: goal_radius
-          value: 2.000000
-        - key: stop
-          value: false
+        z: 0.261268079
     - id: registed_0_1792207736380120120
       position:
         x: -13.957756
@@ -596,338 +1210,86 @@ waypoint_server:
           value: false
         - key: goal_radius
           value: 3.000000
-    - id: registed_0_1792207870380232612
+    - id: registed_1_1796392608281324824
       position:
-        x: -80.915596
-        y: -115.158859
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: false
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_1_1796392017084992147
-      position:
-        x: -256.951172
-        y: 419.272583
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_0_1792207958380126970
-      position:
-        x: -99.9367676
-        y: -10.9528503
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792207914380124702
-      position:
-        x: -89.408783
-        y: -64.3750534
-        z: -2.99999619
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-    - id: registed_1_1794023129817401253
-      position:
-        x: -102.420975
-        y: 220.961151
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -3.01729298
-      properties:
-        - key: goal_radius
-          value: 3.000000
-        - key: stop
-          value: false
-    - id: registed_1_1794024485201602025
-      position:
-        x: -85.1006317
-        y: -91.5524673
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: false
-        - key: goal_radius
-          value: 1.0
-    - id: registed_0_1792208032380224250
-      position:
-        x: -77.0552521
-        y: 40.0493469
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: goal_radius
-          value: 2.000000
-    - id: 2
-      position:
-        x: 0.157587051
-        y: -15.212821
-        z: -3
-      euler_angles:
-        x: -0
-        y: -0
-        z: 1.58006132
-      properties:
-        - key: stop
-          value: false
-        - key: goal_radius
-          value: 5
-    - id: registed_1_1796392908715112029
-      position:
-        x: -7.01833344
-        y: 24.8814011
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392539285563039
-      position:
-        x: -56.4432068
-        y: 405.595795
+        x: -153.455994
+        y: 433.371643
         z: -3
       euler_angles:
         x: -0
         y: 0
-        z: 0.261268079
-    - id: registed_0_1792208050380331545
+        z: 0.0994291231
+    - id: registed_0_1796472981897884868
       position:
-        x: -83.0286026
-        y: 96.1554337
+        x: -225.629364
+        y: 421.031433
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-      properties:
-        - key: goal_radius
-          value: 3.000000
-        - key: stop
-          value: false
-    - id: registed_0_1792207996380427422
-      position:
-        x: -78.7503662
-        y: 9.98347473
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_0_1792207792380160105
-      position:
-        x: -16.7374878
-        y: -84.572197
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-      properties:
-        - key: stop
-          value: ""
-        - key: goal_radius
-          value: 2.000000
-    - id: registed_1_1796391755943421257
-      position:
-        x: -179.825806
-        y: 218.539062
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391907725748854
-      position:
-        x: -249.937851
-        y: 206.699081
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
+        z: -3.04849529
       properties:
         - key: stop
           value: true
-    - id: registed_1_1796392548919003012
+    - id: registed_1_1796392597928995857
       position:
-        x: -61.8161316
-        y: 405.10498
+        x: -148.400574
+        y: 428.052155
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.0994291231
-    - id: registed_1_1796391916688231334
+    - id: 1
       position:
-        x: -253.496155
-        y: 225.575058
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391924541123742
-      position:
-        x: -262.756409
-        y: 236.311523
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392898905208975
-      position:
-        x: -8.18810463
-        y: 8.21610832
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391947341714744
-      position:
-        x: -268.097137
-        y: 268.766937
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391967472544686
-      position:
-        x: -274.082153
-        y: 306.032074
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392083802210636
-      position:
-        x: -124.045624
-        y: 439.896179
+        x: -5.35558891
+        y: 16.3145218
         z: -3
       euler_angles:
         x: -0
         y: 0
-        z: 0.261268079
-    - id: registed_1_1796391973299489435
+        z: -0
+      properties:
+        - key: goal_radius
+          value: 4.000000
+        - key: stop
+          value: false
+      connections:
+        - 2
+    - id: registed_0_1792212816596706933
       position:
-        x: -281.089386
-        y: 350.267548
+        x: -15.5474548
+        y: -93.5138779
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
-    - id: registed_1_1796391983067517531
+      properties:
+        - key: stop
+          value: false
+    - id: registed_0_1796473596333379255
       position:
-        x: -288.461945
-        y: 396.97226
-        z: -2.99996948
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391990025145231
-      position:
-        x: -286.146606
-        y: 408.17395
+        x: -31.1037426
+        y: 1.82335663
         z: -3
       euler_angles:
         x: 0
         y: 0
-        z: -1.57000005
-    - id: registed_1_1796392865461017419
+        z: -0.87777549
+    - id: registed_0_1796473168523035890
       position:
-        x: -59.3815346
-        y: -4.33372116
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796391999941979676
-      position:
-        x: -275.54895
-        y: 415.332153
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392005394764161
-      position:
-        x: -269.087341
-        y: 417.532043
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392026094742842
-      position:
-        x: -247.236664
-        y: 420.760498
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392559167552842
-      position:
-        x: -77.6576843
-        y: 402.512421
+        x: -264.304108
+        y: 244.012375
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.0994291231
-    - id: registed_1_1796392058533481081
+    - id: registed_0_1792207968383367034
       position:
-        x: -221.466888
-        y: 421.603943
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_0_1792207934380246495
-      position:
-        x: -94.6186447
-        y: -28.2013474
+        x: -70.6738663
+        y: -6.56838226
         z: -3
       euler_angles:
         x: 0
@@ -936,64 +1298,33 @@ waypoint_server:
       properties:
         - key: stop
           value: ""
-    - id: registed_1_1796392068943968165
+    - id: registed_1_1796392119341463219
       position:
-        x: -198.871643
-        y: 428.371948
+        x: -40.8848877
+        y: 448.529419
         z: -3
       euler_angles:
         x: -0
         y: 0
         z: 0.261268079
-    - id: registed_1_1796392569839475086
+    - id: registed_0_1792212880596771450
       position:
-        x: -93.2228088
-        y: 400.236267
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.0994291231
-    - id: registed_1_1796392032461471782
-      position:
-        x: -245.098114
-        y: 417.488647
+        x: -15.8917694
+        y: -105.406395
         z: -3
       euler_angles:
         x: 0
         y: 0
         z: -1.57000005
-    - id: registed_1_1796392040704879148
+      properties:
+        - key: stop
+          value: false
+        - key: goal_radius
+          value: 2.000000
+    - id: registed_1_1796392515230955728
       position:
-        x: -225.601013
-        y: 421.016174
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796391782927526682
-      position:
-        x: -218.576691
-        y: 212.385925
-        z: -3
-      euler_angles:
-        x: 0
-        y: 0
-        z: -1.57000005
-    - id: registed_1_1796392063878768838
-      position:
-        x: -218.162476
-        y: 425.084961
-        z: -3
-      euler_angles:
-        x: -0
-        y: 0
-        z: 0.261268079
-    - id: registed_1_1796392090049934382
-      position:
-        x: -82.5867615
-        y: 446.313354
+        x: -31.3400879
+        y: 395.26535
         z: -3
       euler_angles:
         x: -0
